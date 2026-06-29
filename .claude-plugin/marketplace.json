@@ -1,0 +1,22 @@
+{
+  "name": "code-perf-tuner-skills",
+  "owner": {
+    "name": "code-perf-tuner",
+    "email": ""
+  },
+  "metadata": {
+    "description": "Code performance auto-tuning skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "performance-skills",
+      "description": "Collection of performance optimization skills including code bottleneck analysis, algorithm replacement, caching strategies, concurrency optimization, and benchmark comparison",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/code-perf-tuner"
+      ]
+    }
+  ]
+}
